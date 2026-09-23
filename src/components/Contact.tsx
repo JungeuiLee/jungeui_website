@@ -7,7 +7,7 @@ export default function Contact() {
             </a>
         <div className="flex flex-col sm:flex-row gap-4 mt-6">
             <a
-            href="https://drive.google.com/file/d/14exGbMtdx9VvoiP6xgKOVbtPImdn3gE3/view?usp=sharing"
+            href="https://drive.google.com/file/d/1x3ppan0dLDRwDik-KpI8uIaijVmFijsf/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-white text-black px-6 py-2 rounded hover:bg-zinc-200 transition"
