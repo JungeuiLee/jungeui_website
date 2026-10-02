@@ -55,7 +55,7 @@ const experiences: ExperienceItem[] = [
   {
     id: 'bamboo',
     company: 'Bamboo: Campus Community',
-    role: 'Co-Founder & Head of Engineering',
+    role: 'Co-Founder & Lead Engineer',
     date: 'Jan 2026 – Present',
     badge: 'Ongoing',
     color: '#ea580c',
