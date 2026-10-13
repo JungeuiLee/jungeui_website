@@ -27,10 +27,11 @@ const experiences: ExperienceItem[] = [
     color: '#2563eb',
     icon: <Briefcase size={24} />,
     description:
-      'Supported mission-critical tactical communication systems in high-reliability field environments, coordinating with cross-functional units to maintain full interoperability.',
-    technologies: ['TICN', 'Networking', 'Linux', 'Hardware Diagnostics'],
+      'Tactical communications specialist in the signal battalion directly attached to a Marine division, which ran communications for the entire division.',
+    technologies: ['TICN', 'MSAP Circuits', 'IP Addressing & Subnets', 'Firewall Rules', 'Hardware Diagnostics'],
     achievements: [
-      'Maintained mission-critical communication systems with >99% uptime in high-reliability environments',
+      'Operated TICN (Tactical Information Communication Network) links across multiple military units, sustaining over 99% network uptime',
+      'Provisioned MSAP subscriber circuits for connected units, assigning IP addresses and subnets and configuring firewall rules to restrict inbound access',
       'Diagnosed and resolved hardware and system-level issues under time-sensitive field conditions',
       'Coordinated cross-functional operations with U.S. Marine Corps teams, ensuring full interoperability',
     ],
@@ -44,12 +45,12 @@ const experiences: ExperienceItem[] = [
     color: '#2563eb',
     icon: <Briefcase size={24} />,
     description:
-      'Maintained and extended a client-facing web interface for a media/communications company based in Daegu, South Korea.',
-    technologies: ['JavaScript', 'Responsive Design', 'UI/UX', 'Web'],
+      "Built and maintained an architecture design studio's web platform in React, at a company based in Daegu, South Korea.",
+    technologies: ['React', 'JavaScript', 'Responsive Design', 'UI/UX'],
     achievements: [
-      'Improved layout consistency and mobile responsiveness across desktop and mobile browsers',
-      'Iterated on UI changes based on feedback from engineers and designers',
-      'Collaborated with engineers to support content delivery workflows and improve reliability of client deliverables',
+      'Built new features and maintained existing pages for the platform in React',
+      'Designed reusable components to keep layout consistent across pages',
+      'Resolved responsiveness issues across desktop and mobile based on designer feedback',
     ],
   },
   {
@@ -66,6 +67,7 @@ const experiences: ExperienceItem[] = [
     achievements: [
       "Architected the application's data model, authentication flow, and OTP-based email verification system",
       'Designed Firestore security rules and composite indexes to support a scalable, production-grade service',
+      'Load-tested counters with 1,000 concurrent events (48 events/s plateau) and built a scheduled reconciliation job with email alerts to repair counter drift',
       'Directed the technical roadmap across cloud infrastructure, notification systems, and Flutter/Dart client integration',
       'Grew the platform through active outreach, expanding from the first campus to additional schools',
     ],
@@ -80,11 +82,11 @@ const experiences: ExperienceItem[] = [
     icon: <FlaskConical size={24} />,
     description:
       'Undergraduate researcher in the Algorithm-Platform Exploration for Efficient AI (APEX) Lab at the University of Minnesota, contributing to a circuit-domain foundation model project across ML systems and EDA.',
-    technologies: ['CUDA', 'GPU Programming', 'PyTorch', 'Data Annotation'],
+    technologies: ['Python', 'LLM APIs', 'Evaluation', 'PyTorch'],
     achievements: [
-      'Conducted data annotation for a circuit-domain foundation model project, correcting AI-generated descriptions of CAD, VLSI, and computer architecture figures/tables',
-      'Performed GPU programming research reproducing FlashAttention (v1–v4) from first principles',
-      'Implemented and validated CUDA kernels on a multi-GPU lab server (8x RTX 6000 Ada)',
+      'Wrote a Python pipeline that uses an LLM to draft descriptions of CAD, VLSI, and computer architecture figures and tables from engineering textbooks',
+      'Defined the review criteria and verified about 1,300 generated outputs, correcting errors before they reached the dataset',
+      'Tracked recurring failure modes, such as unrecognized figures, tables copied incorrectly, and confused AND/OR/XOR gates, to guide prompt changes',
       'Collaborated with a PhD student mentor through weekly research progress reviews',
     ],
   },
@@ -97,12 +99,11 @@ const experiences: ExperienceItem[] = [
     color: '#475569',
     icon: <Wrench size={24} />,
     description:
-      'Supports the Microlab facility at Smith Hall, University of Minnesota, keeping lab equipment and software environments running for students and researchers.',
-    technologies: ['Hardware Maintenance', 'IT Support', 'Linux'],
+      'Front-desk technical support at the Microlab in Smith Hall, University of Minnesota, helping students and researchers with computers, software, printing, and accounts.',
+    technologies: ['IT Support', 'Troubleshooting', 'Lab Software'],
     achievements: [
-      'Maintain and troubleshoot lab equipment and software environments used by students and researchers',
-      'Provide technical support and guidance to students on hardware setup, software configuration, and equipment usage',
-      'Coordinate with lab management to manage inventory and uphold lab operational standards',
+      'Troubleshoot computer, software, printing, and account access issues for students and researchers',
+      'Support specialized lab software, resolving installation, setup, and configuration problems',
     ],
   },
 ];

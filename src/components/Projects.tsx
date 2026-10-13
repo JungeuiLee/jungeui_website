@@ -22,6 +22,13 @@ const projects: Project[] = [
     github: "https://github.com/JungeuiLee/bamboo_architecture",
   },
   {
+    title: "Computer Networks Projects",
+    tech: "Python, TCP Sockets, Mininet, POX/OpenFlow, GCP",
+    description:
+      "Three networking projects, each at a different layer of the stack. A multithreaded TCP trivia server and client that exchange newline-delimited JSON messages, deployed on a Google Cloud VM behind firewall rules. A Go-Back-N sender and receiver with a 7-packet sliding window over 3-bit sequence numbers, cumulative ACKs, checksums, and a single retransmission timer, tested over a lossy, corrupting channel. And a POX OpenFlow controller that turns switches into self-learning Ethernet switches \u2014 installing forward and reverse flow rules for known hosts and flooding unknown destinations \u2014 measured on Mininet topologies with ping and iPerf.",
+    github: "https://github.com/JungeuiLee/computer-networks-projects",
+  },
+  {
     title: "Course Scheduler (CSP)",
     tech: "Python, matplotlib",
     description:
@@ -35,7 +42,7 @@ const projects: Project[] = [
     title: "GPU Video Editor",
     tech: "C++, OpenGL, GLFW, FFmpeg, FreeType, GTest",
     description:
-      "A desktop video editor built on a timeline model: multiple tracks hold image, video, text, and caption assets behind one unified interface, and the renderer composites them frame by frame with alpha blending. Export runs through FFmpeg (H.264/MP4, plus PNG/JPEG/BMP stills) behind a facade that hides the codec and color-space conversion. The filter system is a Strategy hierarchy \u2014 Gaussian blur, directional Sobel edge detection, threshold, greyscale, and mean blur \u2014 with CPU reference implementations verified by a GTest suite and equivalent GLSL shader paths for the interactive editor. Architecture leans on Adapter, Abstract Factory, Composite, Facade, Command, Observer, and MVC.",
+      "Team project. A desktop video editor built on a timeline model: multiple tracks hold image, video, text, and caption assets behind one unified interface, and the renderer composites them frame by frame with alpha blending. Export runs through FFmpeg (H.264/MP4, plus PNG/JPEG/BMP stills) behind a facade that hides the codec and color-space conversion. The filter system is a Strategy hierarchy \u2014 Gaussian blur, directional Sobel edge detection, threshold, greyscale, and mean blur \u2014 with CPU reference implementations verified by a GTest suite and equivalent GLSL shader paths for the interactive editor. My part was the blur filter.",
     image: "/videoEditor.png",
     github: "https://github.com/JungeuiLee/GPU_Video_Editor",
   },
@@ -53,7 +60,7 @@ const projects: Project[] = [
     description:
       "This site. Built with Next.js and TypeScript, focusing on type-safe reusable components, responsive layout, and a structure that stays easy to extend as new work gets added.",
     image: "/jungeuiPortfolio.png",
-    github: "https://github.com/justice-1297-dev/jungeui_website",
+    github: "https://github.com/JungeuiLee/jungeui_website",
     demo: "https://jungeui-website.vercel.app/",
   },
   // Temporarily hidden — early self-taught practice projects.

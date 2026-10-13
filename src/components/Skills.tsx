@@ -2,7 +2,7 @@ const skillGroups = [
   {
     title: "Languages",
     items:
-      "Python, C++, C, TypeScript, JavaScript, Java, SQL, Dart, GLSL, CUDA, OCaml",
+      "Python, C++, C, TypeScript, JavaScript, Java, SQL, Dart, GLSL, OCaml",
   },
   {
     title: "Frameworks & Libraries",
@@ -13,6 +13,10 @@ const skillGroups = [
     title: "Data & Infrastructure",
     items:
       "Firebase (Firestore, Auth, Cloud Functions), PostgreSQL, MySQL, MongoDB, AWS, GCP, Vercel",
+  },
+  {
+    title: "Networking",
+    items: "TCP/IP, HTTP, DNS, Socket Programming, SDN/OpenFlow, Mininet, iPerf",
   },
   {
     title: "Tools",
