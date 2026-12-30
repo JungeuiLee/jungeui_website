@@ -7,21 +7,22 @@ export default function About() {
       <div className="max-w-3xl text-center">
         <h2 className="text-3xl font-bold mb-8">About Me</h2>
         <p className="text-zinc-400 text-lg leading-relaxed">
-          Computer Science undergraduate at the University of Minnesota – Twin Cities,
-          working across GPU and ML systems research, full-stack engineering, and
-          early-stage product development.
+          Computer Science senior at the University of Minnesota – Twin Cities,
+          graduating in May 2027, focused on backend engineering and AI.
         </p>
         <p className="text-zinc-400 text-lg leading-relaxed mt-6">
-          I&apos;m currently an undergraduate research assistant in a GPU and ML systems
-          lab, contributing to a circuit-domain foundation model project. Alongside that I
-          lead engineering for Bamboo, an anonymous campus community app now live on the
-          App Store, where I own the data model, authentication, and cloud infrastructure
-          end to end.
+          Right now I do research in the APEX Lab, building Python pipelines that use
+          LLMs to create training data for a circuit-domain AI model, and work as a
+          teaching assistant in the university&apos;s Microlab. I also co-founded Bamboo, a
+          campus community app on the App Store, where I built the entire backend. On the
+          side, I build projects like a real-time transit simulator developed with a team
+          of AI agents.
         </p>
         <p className="text-zinc-400 text-lg leading-relaxed mt-6">
-          What connects them is an interest in systems-level performance attached to
-          something people actually use — whether that means a GPU rendering pipeline, a
-          filter running in a shader, or the backend behind a shipped app.
+          Across my research, Bamboo, and personal projects, the common thread is
+          building systems people actually use, from a backend that holds up under real
+          traffic to tools that put AI to work. I&apos;m excited for what comes next and
+          eager to keep growing as an engineer.
         </p>
       </div>
     </section>

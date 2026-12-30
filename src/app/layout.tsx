@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ['latin'] })
 export const metadata: Metadata = {
   title: 'Jungeui Lee Portfolio',
   description:
-    'Jungeui Lee — Computer Science undergraduate working across GPU and ML systems research, full-stack engineering, and shipped products.',
+    'Jungeui Lee — Computer Science senior at the University of Minnesota solving real problems with software and digging into AI/ML research.',
 }
 
 export default function RootLayout({

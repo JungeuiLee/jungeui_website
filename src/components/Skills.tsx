@@ -1,26 +1,24 @@
 const skillGroups = [
   {
     title: "Languages",
-    items:
-      "Python, C++, C, TypeScript, JavaScript, Java, SQL, Dart, GLSL, OCaml",
+    items: "Python, TypeScript, JavaScript, Java, SQL, C, C++, GLSL",
   },
   {
     title: "Frameworks & Libraries",
     items:
-      "React, Next.js, Flutter, FastAPI, Django, Express.js, Spring Boot, Tailwind CSS, PyTorch, OpenGL, FFmpeg, GLFW, FreeType, GTest",
+      "React, Next.js, Node.js, PyTorch, scikit-learn, pandas, NumPy, Tailwind CSS, OpenGL, FFmpeg",
   },
   {
-    title: "Data & Infrastructure",
-    items:
-      "Firebase (Firestore, Auth, Cloud Functions), PostgreSQL, MySQL, MongoDB, AWS, GCP, Vercel",
+    title: "Data & Cloud",
+    items: "Firebase (Firestore, Auth, Cloud Functions, Storage), Google Cloud (GCP), Vercel",
   },
   {
     title: "Networking",
-    items: "TCP/IP, HTTP, DNS, Socket Programming, SDN/OpenFlow, Mininet, iPerf",
+    items: "TCP/IP, HTTP, WebSocket, Socket Programming, SDN/OpenFlow, Mininet, iPerf",
   },
   {
     title: "Tools",
-    items: "Git, GitHub Actions, Linux, Bash, CMake, GDB, Vite",
+    items: "Git, GitHub, Linux, CMake, AI Agents (Claude Code)",
   },
 ];
 

@@ -13,27 +13,63 @@ type ExperienceItem = {
   icon: React.ReactNode;
   description: string;
   website?: string;
+  caseStudy?: string;
   technologies: string[];
   achievements: string[];
 };
 
 const experiences: ExperienceItem[] = [
   {
-    id: 'marine-corps',
-    company: 'Republic of Korea Marine Corps',
-    role: 'Tactical Communications Specialist',
-    date: 'Aug 2023 – Feb 2025',
-    badge: '18 months',
-    color: '#2563eb',
-    icon: <Briefcase size={24} />,
+    id: 'bamboo',
+    company: 'Bamboo: Campus Community',
+    role: 'Co-Founder & Lead Engineer',
+    date: 'Jan 2026 – Present',
+    badge: 'Ongoing',
+    color: '#ea580c',
+    icon: <Rocket size={24} />,
     description:
-      'Tactical communications specialist in the signal battalion directly attached to a Marine division, which ran communications for the entire division.',
-    technologies: ['TICN', 'MSAP Circuits', 'IP Addressing & Subnets', 'Firewall Rules', 'Hardware Diagnostics'],
+      'A campus community app on the App Store for international students in the U.S., with sign-up verified by school email. I co-founded it, lead its development, and built its entire backend.',
+    website: 'https://apps.apple.com/us/app/bamboo-campus-community/id6799337020',
+    caseStudy: 'https://github.com/JungeuiLee/bamboo_architecture',
+    technologies: ['Firebase', 'Firestore', 'Cloud Functions', 'Firebase Auth', 'Security Rules', 'JavaScript'],
     achievements: [
-      'Operated TICN (Tactical Information Communication Network) links across multiple military units, sustaining over 99% network uptime',
-      'Provisioned MSAP subscriber circuits for connected units, assigning IP addresses and subnets and configuring firewall rules to restrict inbound access',
-      'Diagnosed and resolved hardware and system-level issues under time-sensitive field conditions',
-      'Coordinated cross-functional operations with U.S. Marine Corps teams, ensuring full interoperability',
+      'Built the entire backend and grew the app to 600+ registered students at six universities',
+      'Load-tested the backend with 1,200 events hitting one post at once: zero failed writes, with a measured limit of about 48 events/sec',
+      'Built one-time-code email sign-up that never reveals which emails are registered, blocking a common way attackers find accounts',
+    ],
+  },
+  {
+    id: 'ding-lab',
+    company: "UMN APEX Lab",
+    role: 'Undergraduate Research Assistant',
+    date: 'May 2026 – Present',
+    badge: 'Ongoing',
+    color: '#0d9488',
+    icon: <FlaskConical size={24} />,
+    description:
+      'Undergraduate researcher in the Algorithm-Platform Exploration for Efficient AI (APEX) Lab at the University of Minnesota, building training data for a circuit-domain AI model.',
+    technologies: ['Python', 'LLM APIs', 'Prompt Engineering', 'Evaluation'],
+    achievements: [
+      'Built a Python pipeline that sends circuit diagrams from engineering textbooks to an LLM and saves its descriptions as training data',
+      'Defined the review criteria and evaluated 1,700+ AI-generated descriptions, finding that 77% contained technical errors',
+      "Grouped the model's recurring mistakes (misread tables, mixed-up logic gates) and rewrote prompts to fix them, reducing corrections",
+    ],
+  },
+  {
+    id: 'micro-lab-ta',
+    company: 'University of Minnesota Microlab',
+    role: 'Undergraduate Teaching Assistant',
+    date: 'Sep 2026 – Present',
+    badge: 'Ongoing',
+    color: '#475569',
+    icon: <Wrench size={24} />,
+    description:
+      'Front-desk IT support at the Microlab in Smith Hall, University of Minnesota, for students and researchers.',
+    technologies: ['IT Support', 'Windows', 'Linux', 'Troubleshooting'],
+    achievements: [
+      'Provide front-desk IT support, fixing login, account, software, and printing problems',
+      'Troubleshoot and maintain 20 Windows and Linux lab computers so they are ready for classes and research',
+      'Install specialized lab software and help students and researchers set it up',
     ],
   },
   {
@@ -54,56 +90,20 @@ const experiences: ExperienceItem[] = [
     ],
   },
   {
-    id: 'bamboo',
-    company: 'Bamboo: Campus Community',
-    role: 'Co-Founder & Lead Engineer',
-    date: 'Jan 2026 – Present',
-    badge: 'Ongoing',
-    color: '#ea580c',
-    icon: <Rocket size={24} />,
+    id: 'marine-corps',
+    company: 'Republic of Korea Marine Corps',
+    role: 'Tactical Communications Specialist',
+    date: 'Aug 2023 – Feb 2025',
+    badge: '18 months',
+    color: '#2563eb',
+    icon: <Briefcase size={24} />,
     description:
-      'An anonymous, identity-verified campus community app for Korean international students in the U.S. — leading all engineering from the ground up.',
-    technologies: ['Flutter', 'Dart', 'Firebase', 'Firestore', 'Cloud Functions', 'OTP Auth'],
+      'Tactical communications specialist in the Intelligence & Communications Battalion of the ROK 1st Marine Division, during mandatory military service.',
+    technologies: ['TICN', 'MSAP Base Station', 'HF/VHF Radio', 'IP Addressing', 'Antenna Installation'],
     achievements: [
-      "Architected the application's data model, authentication flow, and OTP-based email verification system",
-      'Designed Firestore security rules and composite indexes to support a scalable, production-grade service',
-      'Load-tested counters with 1,000 concurrent events (48 events/s plateau) and built a scheduled reconciliation job with email alerts to repair counter drift',
-      'Directed the technical roadmap across cloud infrastructure, notification systems, and Flutter/Dart client integration',
-      'Grew the platform through active outreach, expanding from the first campus to additional schools',
-    ],
-  },
-  {
-    id: 'ding-lab',
-    company: "UMN APEX Lab",
-    role: 'Undergraduate Research Assistant',
-    date: 'May 2026 – Present',
-    badge: 'Ongoing',
-    color: '#0d9488',
-    icon: <FlaskConical size={24} />,
-    description:
-      'Undergraduate researcher in the Algorithm-Platform Exploration for Efficient AI (APEX) Lab at the University of Minnesota, contributing to a circuit-domain foundation model project across ML systems and EDA.',
-    technologies: ['Python', 'LLM APIs', 'Evaluation', 'PyTorch'],
-    achievements: [
-      'Wrote a Python pipeline that uses an LLM to draft descriptions of CAD, VLSI, and computer architecture figures and tables from engineering textbooks',
-      'Defined the review criteria and verified about 1,300 generated outputs, correcting errors before they reached the dataset',
-      'Tracked recurring failure modes, such as unrecognized figures, tables copied incorrectly, and confused AND/OR/XOR gates, to guide prompt changes',
-      'Collaborated with a PhD student mentor through weekly research progress reviews',
-    ],
-  },
-  {
-    id: 'micro-lab-ta',
-    company: 'Micro Lab TA',
-    role: 'Undergraduate Teaching Assistant, University of Minnesota',
-    date: 'Sep 2026 – Present',
-    badge: 'Ongoing',
-    color: '#475569',
-    icon: <Wrench size={24} />,
-    description:
-      'Front-desk technical support at the Microlab in Smith Hall, University of Minnesota, helping students and researchers with computers, software, printing, and accounts.',
-    technologies: ['IT Support', 'Troubleshooting', 'Lab Software'],
-    achievements: [
-      'Troubleshoot computer, software, printing, and account access issues for students and researchers',
-      'Support specialized lab software, resolving installation, setup, and configuration problems',
+      'Integrated U.S. and Korean Marine Corps radio systems in a combined exercise (KMEP), enabling direct contact between forces',
+      'Operated TICN (Tactical Information Communication Network) links and a mobile communications base station (MSAP), keeping HF/VHF radio networks running 24/7',
+      'Served as an English–Korean interpreter between U.S. and Korean Marine Corps teams during Ulchi Freedom Shield',
     ],
   },
 ];
@@ -152,15 +152,29 @@ function ExperienceCard({ exp }: { exp: ExperienceItem }) {
 
             <p className="text-zinc-300 mb-4">{exp.description}</p>
 
-            {exp.website && (
-              <a
-                href={exp.website}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-400 hover:underline block mb-6"
-              >
-                Go to Website →
-              </a>
+            {(exp.website || exp.caseStudy) && (
+              <div className="flex flex-col gap-2 mb-6">
+                {exp.website && (
+                  <a
+                    href={exp.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-400 hover:underline w-fit"
+                  >
+                    Download on the App Store →
+                  </a>
+                )}
+                {exp.caseStudy && (
+                  <a
+                    href={exp.caseStudy}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-400 hover:underline w-fit"
+                  >
+                    Architecture Case Study →
+                  </a>
+                )}
+              </div>
             )}
 
             <h4 className="text-sm font-semibold text-zinc-400 uppercase tracking-wide mb-2">

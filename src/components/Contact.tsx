@@ -5,6 +5,9 @@ export default function Contact() {
             <a href="mailto:justicelee.dev@gmail.com" className="text-zinc-400 hover:text-white transition mb-2">
             justicelee.dev@gmail.com
             </a>
+            <p className="text-sm text-zinc-500">
+            Minneapolis, MN · U.S. Permanent Resident
+            </p>
         <div className="flex flex-col sm:flex-row gap-4 mt-6">
             <a
             href="https://drive.google.com/file/d/1x3ppan0dLDRwDik-KpI8uIaijVmFijsf/view?usp=sharing"

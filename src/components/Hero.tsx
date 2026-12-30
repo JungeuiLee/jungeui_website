@@ -1,12 +1,10 @@
 'use client'
 
 import { useEffect, useState } from "react";
-import { useRouter } from "next/navigation";
 
 export default function Hero() {  
     const [mnTime, setMnTime] = useState("")
     const [seoulTime, setSeoulTime] = useState("")
-    const router = useRouter();
 
     useEffect(()=> {
         const updateTime = () => {
@@ -15,14 +13,12 @@ export default function Hero() {
                 timeZone: "America/Chicago",
                 hour: "2-digit",
                 minute: "2-digit",
-                second: "2-digit",
                 hour12: false,
             };
             const krOptions:Intl.DateTimeFormatOptions = {
                 timeZone: "Asia/Seoul",
                 hour: "2-digit",
                 minute: "2-digit",
-                second: "2-digit",
                 hour12: false,
             };
         setMnTime(new Intl.DateTimeFormat("en-US", mnOptions).format(now));
@@ -53,16 +49,14 @@ export default function Hero() {
             Computer Science @ University of Minnesota - Twin Cities
         </p>
         <p className="text-lg md:text-xl text-zinc-400 max-w-3xl">
-            GPU &amp; ML systems research, full-stack engineering, and a live iOS app.
+            Solving real problems with software, and digging into AI/ML research.
         </p>
-        <div className="mb-4 flex flex-col sm:flex-row gap-4 text-sm text-zinc-400">
-            <p className="italic cursor-pointer hover:text-blue-400 transition">
-            {/* onClick={() => router.push('/usa')} */}
-            🇺🇸 TIME IN MINNEAPOLIS - {mnTime}
+        <div className="mt-4 flex flex-col sm:flex-row gap-2 sm:gap-6 text-sm">
+            <p className="italic text-zinc-300">
+            🇺🇸 BASED IN MINNEAPOLIS · {mnTime}
             </p>
-            <p className="italic cursor-pointer hover:text-blue-400 transition">
-            {/* onClick={() => router.push('/korea')} */}
-            🇰🇷 TIME IN SEOUL - {seoulTime}
+            <p className="italic text-zinc-500">
+            🇰🇷 HOMETOWN SEOUL · {seoulTime}
             </p>
         </div>
         </section>
