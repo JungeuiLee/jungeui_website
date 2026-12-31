@@ -22,13 +22,13 @@ const experiences: ExperienceItem[] = [
   {
     id: 'bamboo',
     company: 'Bamboo: Campus Community',
-    role: 'Co-Founder & Lead Engineer',
+    role: 'Lead Engineer',
     date: 'Jan 2026 – Present',
     badge: 'Ongoing',
     color: '#ea580c',
     icon: <Rocket size={24} />,
     description:
-      'A campus community app on the App Store for international students in the U.S., with sign-up verified by school email. I co-founded it, lead its development, and built its entire backend.',
+      'A campus community app on the App Store for international students in the U.S., with sign-up verified by school email. I lead its development and built its entire backend.',
     website: 'https://apps.apple.com/us/app/bamboo-campus-community/id6799337020',
     caseStudy: 'https://github.com/JungeuiLee/bamboo_architecture',
     technologies: ['Firebase', 'Firestore', 'Cloud Functions', 'Firebase Auth', 'Security Rules', 'JavaScript'],

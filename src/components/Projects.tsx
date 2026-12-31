@@ -75,7 +75,7 @@ const projects: Project[] = [
       "A multi-track desktop video editor that exports MP4; I built the blur filter.",
     description:
       "Team project. A desktop video editor built on a timeline model: multiple tracks hold image, video, text, and caption assets behind one unified interface, and the renderer composites them frame by frame with alpha blending. Export runs through FFmpeg (H.264/MP4, plus PNG/JPEG/BMP stills) behind a facade that hides the codec and color-space conversion. The filter system is a Strategy hierarchy \u2014 Gaussian blur, directional Sobel edge detection, threshold, greyscale, and mean blur \u2014 with CPU reference implementations verified by a GTest suite and equivalent GLSL shader paths for the interactive editor. My part was the blur filter.",
-    image: "/videoEditor.png",
+    image: "/videoEditorUI.png",
     github: "https://github.com/JungeuiLee/GPU_Video_Editor",
   },
   // Hidden from the grid (Bamboo is covered under Experience; the portfolio is this site).
@@ -85,7 +85,7 @@ const projects: Project[] = [
     title: "Bamboo: Campus Community",
     tech: "Firebase (Firestore, Auth, Cloud Functions), JavaScript",
     description:
-      "A live iOS app on the App Store \u2014 a campus community for international students in the U.S., where sign-up requires a school email. I co-founded it and built its entire backend: the Firestore data model with each school's content kept separate by security rules, a one-time-code email sign-up built so that registered and unregistered addresses behave identically (preventing account enumeration), notifications created only on the server through Cloud Functions, and a scheduled job that recalculates counts to fix drift under heavy traffic. 600+ registered students at six universities so far.",
+      "A live iOS app on the App Store \u2014 a campus community for international students in the U.S., where sign-up requires a school email. I lead its development and built its entire backend: the Firestore data model with each school's content kept separate by security rules, a one-time-code email sign-up built so that registered and unregistered addresses behave identically (preventing account enumeration), notifications created only on the server through Cloud Functions, and a scheduled job that recalculates counts to fix drift under heavy traffic. 600+ registered students at six universities so far.",
     appstore: "https://apps.apple.com/us/app/bamboo-campus-community/id6799337020",
     github: "https://github.com/JungeuiLee/bamboo_architecture",
   },

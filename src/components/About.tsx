@@ -13,8 +13,8 @@ export default function About() {
         <p className="text-zinc-400 text-lg leading-relaxed mt-6">
           Right now I do research in the APEX Lab, building Python pipelines that use
           LLMs to create training data for a circuit-domain AI model, and work as a
-          teaching assistant in the university&apos;s Microlab. I also co-founded Bamboo, a
-          campus community app on the App Store, where I built the entire backend. On the
+          teaching assistant in the university&apos;s Microlab. I also lead development of Bamboo, a campus community app on the App Store,
+          and built its entire backend. On the
           side, I build projects like a real-time transit simulator developed with a team
           of AI agents.
         </p>
